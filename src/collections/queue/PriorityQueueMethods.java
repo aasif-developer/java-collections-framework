@@ -19,7 +19,6 @@ public class PriorityQueueMethods {
 
         System.out.println(pq.poll());
         System.out.println(pq);
-        String rank="";
         while(!pq.isEmpty())
         {
             System.out.println(pq.poll()); //poll - returns the top most element
