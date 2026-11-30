@@ -1,17 +1,33 @@
 package collections.introduction;
 import java.util.*;
-public class UserDefinedClassDemo {
-    int[] marks;
-    String[] name;
+class Student {
+    int roll;
+    String name;
+    double marks;
+
+    Student(int RollNo , String FullName , double SubjectMark)
+    {
+        this.roll =RollNo;
+        this.name=FullName;
+        this.marks=SubjectMark;
+    }
+}
+
+public class UserDefinedClassDemo
+{
+
     public static void main(String[] args) {
 
-        UserDefinedClassDemo obj1 = new UserDefinedClassDemo();
+        List<Student> ls = new ArrayList<>();
 
-        obj1.marks=new int[]{10,20,30,40};
-        obj1.name=new String[]{"AASIF","JAVA","DEVELOPER"};
+        ls.add(new Student(52,"AASIF",99.9));
+        ls.add(new Student(53,"AAA",98.5));
+        ls.add(new Student(54,"bbb",95));
 
-        System.out.println(Arrays.toString(obj1.marks));
-        System.out.println(Arrays.toString(obj1.name));
+        for(Student x :ls)
+        {
+            System.out.println(x.roll+" "+x.name+" "+x.marks);
+        }
 
     }
 }
