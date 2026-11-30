@@ -1,14 +1,17 @@
 package collections.introduction;
-
+import java.util.*;
 public class UserDefinedClassDemo {
-    int marks;
-    String name;
+    int[] marks;
+    String[] name;
     public static void main(String[] args) {
 
-        UserDefinedClassDemo obj = new UserDefinedClassDemo();
+        UserDefinedClassDemo obj1 = new UserDefinedClassDemo();
 
-        obj.marks=10;
-        obj.name="AASIF";
+        obj1.marks=new int[]{10,20,30,40};
+        obj1.name=new String[]{"AASIF","JAVA","DEVELOPER"};
+
+        System.out.println(Arrays.toString(obj1.marks));
+        System.out.println(Arrays.toString(obj1.name));
 
     }
 }
