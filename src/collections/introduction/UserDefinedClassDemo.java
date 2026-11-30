@@ -1,5 +1,6 @@
 package collections.introduction;
 import java.util.*;
+
 class Student {
     int roll;
     String name;
@@ -12,7 +13,6 @@ class Student {
         this.marks=SubjectMark;
     }
 }
-
 public class UserDefinedClassDemo
 {
 
@@ -28,7 +28,6 @@ public class UserDefinedClassDemo
         {
             System.out.println(x.roll+" "+x.name+" "+x.marks);
         }
-
     }
 }
 
