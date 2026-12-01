@@ -65,5 +65,14 @@ public class HashSetMethods {
         System.out.println(st);
         System.out.println();
 
+        System.out.println("4.TO CHECK WHETHER ALL ELEMENTS ARE PRESENT");
+        System.out.println("set1:"+ st1);
+        st2.add(99);
+        System.out.println("set2:"+ st2);
+        System.out.println(st1.containsAll(st2));
+
+        System.out.println();
+
+
     }
 }
