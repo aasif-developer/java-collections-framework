@@ -74,5 +74,11 @@ public class HashSetMethods {
         System.out.println();
 
 
+        System.out.println("5.TO CHECK WHETHER PARTICULAR ELEMENT IS PRESENT");
+        System.out.println("set1:"+ st1);
+        System.out.println(st1.contains(3));
+
+        System.out.println();
+
     }
 }
