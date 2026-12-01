@@ -2,7 +2,6 @@ package collections.set;
 import java.util.*;
 public class HashSetMethods {
     public static void main(String[] args) {
-
         Set<Integer> st= new HashSet<>();
 
         //ADD ELEMENTS
@@ -70,15 +69,11 @@ public class HashSetMethods {
         st2.add(99);
         System.out.println("set2:"+ st2);
         System.out.println(st1.containsAll(st2));
-
         System.out.println();
-
 
         System.out.println("5.TO CHECK WHETHER PARTICULAR ELEMENT IS PRESENT");
         System.out.println("set1:"+ st1);
         System.out.println(st1.contains(3));
-
         System.out.println();
-
     }
 }
