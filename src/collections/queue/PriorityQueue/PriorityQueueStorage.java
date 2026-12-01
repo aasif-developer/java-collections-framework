@@ -1,4 +1,4 @@
-package collections.queue;
+package collections.queue.PriorityQueue;
 import java.util.*;
 public class PriorityQueueStorage {
     public static void main(String[] args) {

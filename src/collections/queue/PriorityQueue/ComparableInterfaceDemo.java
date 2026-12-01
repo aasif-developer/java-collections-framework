@@ -1,4 +1,4 @@
-package collections.queue;
+package collections.queue.PriorityQueue;
 import java.util.*;
 class Employee implements Comparable<Employee>
 {

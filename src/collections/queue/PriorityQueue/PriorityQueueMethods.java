@@ -1,4 +1,4 @@
-package collections.queue;
+package collections.queue.PriorityQueue;
 import java.util.*;
 public class PriorityQueueMethods {
     public static void main(String[] args) {
