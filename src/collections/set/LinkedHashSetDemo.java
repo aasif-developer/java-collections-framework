@@ -19,8 +19,8 @@ public class LinkedHashSetDemo {
         Set<Integer> st1 =new HashSet<>();
         st1.add(10);
         st1.add(35);
-        st1.add(29);
-        st1.add(70);
+        st1.add(20);
+        st1.add(40);
         st1.add(50);
 
         System.out.println("HASHSET :");
@@ -30,5 +30,7 @@ public class LinkedHashSetDemo {
 
         System.out.println("HASHCODE OF LINKEDHASHSET :"+st.hashCode());
         System.out.println("HASHCODE OF HASHSET :"+st1.hashCode());
+
+        System.out.println(st.equals(st1));
     }
 }
