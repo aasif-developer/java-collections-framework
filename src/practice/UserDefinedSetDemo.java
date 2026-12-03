@@ -14,7 +14,7 @@ class Students
     }
     public String toString()
     {
-        return ("ROLL NUMBER :"+roll +"  NAME :"+name+"  MARKS:"+marks+"\n");
+        return ("ROLL NUMBER :"+roll +"  NAME :"+name+"  MARKS:"+marks);
     }
 }
 public class UserDefinedSetDemo {
@@ -28,6 +28,9 @@ public class UserDefinedSetDemo {
         st.add(new Students(1 , "IF" , 94));
         st.add(new Students(0 , "ASIF" , 130));
 
-        System.out.println(st);
+        for(Students x : st) {
+            System.out.println(x);
+        }
+
 
     }}
