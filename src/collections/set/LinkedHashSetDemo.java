@@ -10,7 +10,10 @@ public class LinkedHashSetDemo {
         st.add(20);
         st.add(40);
         st.add(50);
-        System.out.println("lINKED HASHSET :"+st);
+        System.out.println("lINKED HASHSET :");
+        for(Integer x : st) {
+            System.out.println(x);
+        }
 
         //HASH SET DOESNT FOLLOWS INSERTION ORDER
         Set<Integer> st1 =new HashSet<>();
@@ -20,6 +23,9 @@ public class LinkedHashSetDemo {
         st1.add(40);
         st1.add(50);
 
-        System.out.println("HASHSET :"+st1);
+        System.out.println("HASHSET :");
+        for(Integer x1 : st1) {
+            System.out.println(x1);
+        }
     }
 }

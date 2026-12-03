@@ -28,9 +28,23 @@ public class UserDefinedSetDemo {
         st.add(new Students(1 , "IF" , 94));
         st.add(new Students(0 , "ASIF" , 130));
 
+        System.out.println("1.HASHSET - NO SORTING");
         for(Students x : st) {
             System.out.println(x);
         }
+        System.out.println();
+
+        System.out.println("2.HASHSET CONVERTED INTO ARRAYLIST  - SORTED");
+        Comparator<Students> ct = (a,b)-> Float.compare(b.marks, a.marks);
+
+        List<Students> ls = new ArrayList<>(st);
+        ls.sort(ct);
+        for(Students x1 : ls) {
+            System.out.println(x1);
+        }
+
+
+
 
 
     }}
