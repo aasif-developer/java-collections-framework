@@ -1,4 +1,4 @@
-package collections.set;
+package collections.set.TreeSet;
 import java.util.*;
 import java.util.TreeSet;
 
