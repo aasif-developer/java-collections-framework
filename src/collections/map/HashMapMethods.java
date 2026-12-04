@@ -23,6 +23,8 @@ public class HashMapMethods {
         System.out.println(map);
 
         System.out.println(map.get(101));  // get
+        System.out.println("TO AVOID NULL POINTER EXCEPTION");
+        System.out.println(map.getOrDefault(103,"ELEMENT NOT FOUND"));
 
         map.put(102, "David");     // update
         System.out.println(map);
