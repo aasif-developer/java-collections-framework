@@ -1,8 +1,5 @@
-
 package collections.map;
-
 import java.util.*;
-
 public class HashtableDemo {
 
     public static void main(String[] args) {
