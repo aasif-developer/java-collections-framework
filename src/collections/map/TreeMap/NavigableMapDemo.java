@@ -25,7 +25,7 @@ public class NavigableMapDemo {
         System.out.println(mp.floorEntry(25));
         System.out.println();
 
-        System.out.println("2.TO RETURN THE NEAREST OR EQUAL GREATER KEY");
+        System.out.println("2.TO RETURN THE NEAREST OR EQUAL GREATER KEY");  //Entry method is used for all commonly
         System.out.println(mp.ceilingKey(23));
         System.out.println(mp.ceilingKey(25));
         System.out.println();
