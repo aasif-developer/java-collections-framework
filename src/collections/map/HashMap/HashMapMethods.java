@@ -1,5 +1,5 @@
 
-package collections.map;
+package collections.map.HashMap;
 
 import java.util.*;
 
