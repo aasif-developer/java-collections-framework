@@ -38,11 +38,5 @@ public class BulkOperationsMethods {
         System.out.println("5.To return both keys and values as set");
         System.out.println(mp.entrySet());
 
-
-
-
-
-
-
     }
 }
