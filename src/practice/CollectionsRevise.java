@@ -128,5 +128,27 @@ public class CollectionsRevise {
         {
             System.out.println(qt1.poll());
         }
+
+        Map<Integer , String > mp = new HashMap<>();
+
+        mp.put(1,"a");
+        mp.put(2,"b");
+        mp.put(3,"c");
+
+        System.out.println(mp);
+
+        Set<Map.Entry<Integer , String>> st1 = mp.entrySet();
+
+        for(Map.Entry<Integer , String> x : st1)
+        {
+        System.out.println(x);
+        }
+
+        Set<Integer> st2 = mp.keySet();
+        for(Integer x1 : st2)
+        {
+            System.out.println(x1 +":"+mp.get(x1));
+        }
+
     }
 }
