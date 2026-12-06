@@ -149,6 +149,15 @@ public class CollectionsRevise {
         {
             System.out.println(x1 +":"+mp.get(x1));
         }
+        Hashtable<Integer , String > ht = new Hashtable<>();
+
+        ht.put(1,"A");
+        ht.put(2,"A");
+        ht.put(3,"A");
+        ht.put(0,"A");
+
+        System.out.println(ht);
+
 
     }
 }
