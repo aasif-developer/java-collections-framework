@@ -158,6 +158,14 @@ public class CollectionsRevise {
 
         System.out.println(ht);
 
+        System.out.println("Iterating using Iterator");
+        Iterator<Map.Entry<Integer , String>> it1 = ht.entrySet().iterator();
+        while(it1.hasNext())
+        {
+            Map.Entry<Integer ,String> me = it1.next();
+            System.out.println(me);
+        }
+
 
     }
 }
